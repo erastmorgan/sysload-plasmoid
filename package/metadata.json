@@ -1,0 +1,22 @@
+{
+    "KPlugin": {
+        "Id": "io.github.erastmorgan.sysload",
+        "Name": "System Load",
+        "Name[ru]": "Нагрузка системы",
+        "Description": "Compact CPU / RAM / Swap / Disk usage line for the panel",
+        "Description[ru]": "Компактная строка CPU / RAM / Swap / диск для панели",
+        "Icon": "utilities-system-monitor",
+        "Authors": [
+            {
+                "Name": "erastmorgan"
+            }
+        ],
+        "Category": "System Information",
+        "License": "MIT",
+        "Version": "1.0.0",
+        "EnabledByDefault": true,
+        "Website": "https://github.com/erastmorgan/sysload-plasmoid"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
